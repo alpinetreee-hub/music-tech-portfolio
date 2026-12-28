@@ -11,7 +11,7 @@ A percussion instrument makes sound when something strikes a resonating surface.
 - **Resonators:** made from recycled materials (cardboard boxes, a $5 secondhand guitar body, and a tambourine), each with a speaker attached and driven by a power amplifier.
 
 ## Files
-- `max-patches/`: Max/MSP and Jitter patches
+- `max-patches/`: Max/MSP and Jitter patches (Open source model called Media Pipe is used: link in signal patch)
 - [`SignalMovementResonance_AmberShi.pdf`](SignalMovementResonance_AmberShi.pdf): project one-pager
 
 ## My role
